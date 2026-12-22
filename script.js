@@ -53,9 +53,71 @@
 		aplicarRuta();
 	}
 
+	function configurarCertificados() {
+		const opciones = [...document.querySelectorAll('.opcion-estudio')];
+		const titulo = document.getElementById('titulo-estudio');
+		const descripcion = document.getElementById('descripcion-estudio');
+		const rutaCertificado = document.getElementById('ruta-certificado');
+		const placeholder = document.getElementById('placeholder-certificado');
+		const imagen = document.getElementById('imagen-certificado');
+
+		if (!opciones.length) return;
+		if (!titulo || !descripcion || !rutaCertificado || !placeholder || !imagen) {
+			console.error('Faltan elementos necesarios para mostrar los certificados.');
+			return;
+		}
+
+		function mostrarCertificado(opcion) {
+			const { titulo: nombre, descripcion: detalle, imagen: ruta } = opcion.dataset;
+			if (!nombre || !detalle || !ruta) {
+				console.error('La opción de educación no tiene todos sus datos.');
+				return;
+			}
+
+			opciones.forEach((elemento) => {
+				const activa = elemento === opcion;
+				elemento.classList.toggle('activa', activa);
+				elemento.setAttribute('aria-pressed', String(activa));
+			});
+
+			titulo.textContent = nombre;
+			descripcion.textContent = detalle;
+			rutaCertificado.textContent = ruta;
+			imagen.alt = `Certificado de ${nombre}`;
+			imagen.hidden = true;
+			imagen.removeAttribute('src');
+			placeholder.hidden = false;
+			placeholder.textContent = 'Cargando imagen del certificado...';
+
+			imagen.onload = () => {
+				imagen.hidden = false;
+				placeholder.hidden = true;
+			};
+			imagen.onerror = () => {
+				imagen.hidden = true;
+				placeholder.hidden = false;
+				placeholder.textContent = 'La imagen aún no está disponible. Agrégala en la ruta indicada.';
+			};
+			imagen.src = ruta;
+		}
+
+		opciones.forEach((opcion) => {
+			opcion.addEventListener('click', () => mostrarCertificado(opcion));
+		});
+
+		mostrarCertificado(opciones.find((opcion) => opcion.classList.contains('activa')) || opciones[0]);
+	}
+
 	if (document.readyState === 'loading') {
 		document.addEventListener('DOMContentLoaded', configurarSecciones);
+		document.addEventListener('DOMContentLoaded', configurarCertificados);
 	} else {
 		configurarSecciones();
+		configurarCertificados();
+	}
+
+	const anioActual = document.querySelector('[data-current-year]');
+	if (anioActual) {
+		anioActual.textContent = new Date().getFullYear();
 	}
 })();

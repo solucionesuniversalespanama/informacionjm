@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Información José Martinez Panamá</title>
+    <title>Información José Martinez</title>
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#04123b">
     <link rel="stylesheet" href="style.css">
@@ -11,6 +11,10 @@
 </head>
 <body>
     <nav aria-label="Navegación principal">
+        <div class="marca-nav" role="img" aria-label="José Martínez">
+            <span class="monograma-nav" aria-hidden="true">JM</span>
+            <span class="nombre-nav">José Martínez</span>
+        </div>
         <ul>
             <li><a class="enlace-menu activo" href="#inicio" aria-current="page">Inicio</a></li>
             <li><a class="enlace-menu" href="#habilidades">Habilidades</a></li>
@@ -22,93 +26,308 @@
 
     <main>
         <section id="inicio">
-            <h1>Bienvenido, soy José Martinez</h1>
-            <div class="lado"><div class="imagen-perfil">
-                <img src="images/perfil.jpg" alt="Retrato de José Martinez">
-            </div>
-            <div class="descripcion"><p >
-                Licenciado en enseñanza e implementación de tecnologías con experiencia demostrable en gestión de
-                proyectos de contenido técnico multiplataforma. Dominio de herramientas de edición multimedia,
-                instalación y configuración de sistemas operativos, programación básica (POO) y ofimática técnica.
-                    Habilidades analíticas aplicadas a la resolución de problemas informáticos y capacidad de aprendizaje
-                    continuo.
-                </p></div>
+            <div class="lado">
+                <div class="descripcion">
+                    <p class="etiqueta-inicio">Tecnología · Educación · Contenido digital</p>
+                    <h1>Hola, soy José Martínez</h1>
+                    <p class="texto-presentacion">
+                        Licenciado en enseñanza e implementación de tecnologías, con experiencia en proyectos de
+                        contenido técnico multiplataforma. Combino edición multimedia, soporte tecnológico y
+                        programación básica para crear soluciones y contenido útil.
+                    </p>
+                    <div class="acciones-inicio">
+                        <a class="boton-inicio principal-inicio" href="#contacto">Hablemos</a>
+                        <a class="boton-inicio secundario-inicio" href="#proyectos">Ver proyectos</a>
+                    </div>
+                </div>
+                <div class="imagen-perfil">
+                    <img src="images/perfil.jpg" alt="Retrato de José Martínez">
+                </div>
             </div>
         </section>
 
         <section id="habilidades" hidden>
-            <h2>Habilidades</h2>
-            <ul>
-                <li>Resolución de problemas tecnológicos</li>
-                <li>Técnico en ofimática</li>
-                <li>Programación orientada a objetos (nivel básico)</li>
-                <li>Dibujo</li>
-            </ul>
+                <header class="encabezado-habilidades">
+                    <p class="etiqueta-habilidades">Competencias</p>
+                    <h2>Habilidades y herramientas</h2>
+                    <p>Conocimientos técnicos y creativos para resolver problemas y desarrollar contenido digital.</p>
+                </header>
+                <div class="tarjetas-habilidades">
+                    <article class="tarjeta-habilidad">
+                        <span class="numero-habilidad" aria-hidden="true">01</span>
+                        <h3>Tecnología y soporte</h3>
+                        <p>Experiencia práctica con sistemas, herramientas de oficina y resolución de problemas tecnológicos.</p>
+                        <ul class="lista-habilidades">
+                            <li>Resolución de problemas tecnológicos</li>
+                            <li>Instalación y configuración de sistemas operativos</li>
+                            <li>Ofimática técnica · Microsoft Office</li>
+                            <li>Programación orientada a objetos <span class="detalle-habilidad">nivel básico</span></li>
+                        </ul>
+                    </article>
 
-            <h2>Sistemas y programas</h2>
-            <ul>
-                <li>MS Office</li>
-                <li>Adobe</li>
-                <li>Davinci Resolve</li>
-                <li>Kdenlive</li>
-                <li>Gimp</li>
-                <li>Inkscape</li>
-                <li>Blender</li>
-            </ul>
+                    <article class="tarjeta-habilidad">
+                        <span class="numero-habilidad" aria-hidden="true">02</span>
+                        <h3>Creación y diseño</h3>
+                        <p>Programas utilizados para edición multimedia, diseño gráfico y modelado 3D.</p>
+                        <div class="grupo-herramientas">
+                            <h4>Edición multimedia</h4>
+                            <ul class="lista-habilidades">
+                                <li>Adobe</li>
+                                <li>DaVinci Resolve</li>
+                                <li>Kdenlive</li>
+                            </ul>
+                        </div>
+                        <div class="grupo-herramientas">
+                            <h4>Diseño y modelado</h4>
+                            <ul class="lista-habilidades">
+                                <li>GIMP</li>
+                                <li>Inkscape</li>
+                                <li>Blender</li>
+                                <li>Dibujo</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            
         </section>
 
         <section id="educacion" hidden>
-            <h2>Educación</h2>
-            <ul>
-                <li>Licenciatura en Informática Aplicada a la Enseñanza e Implementación de Tecnología</li>
-            </ul>
+            <header class="encabezado-educacion">
+                <p class="etiqueta-educacion">Formación</p>
+                <h2>Educación y certificaciones</h2>
+                <p>Selecciona una opción para ver sus detalles y la imagen del certificado cuando esté disponible.</p>
+            </header>
 
-            <h3>Cursos y certificaciones</h3>
-            <ul>
-                <li>Programador orientado a objetos — 2021</li>
-                <li>Técnico en informática (Ofimática) — 2023</li>
-                <li>Cómputo básico — 2023</li>
-                <li>Positioning SAP Business Data Cloud — 2026</li>
-            </ul>
+            <div class="panel-educacion">
+                <div class="lista-estudios" aria-label="Estudios y certificaciones">
+                    <h3>Formación universitaria</h3>
+                    <button class="opcion-estudio activa" type="button" aria-pressed="true"
+                        data-titulo="Licenciatura en Informática Aplicada a la Enseñanza e Implementación de Tecnología"
+                        data-descripcion="Formación universitaria en informática aplicada a la enseñanza y la implementación de tecnología."
+                        data-imagen="images/diploma_page_1.jpg">
+                        <span class="tipo-estudio">Licenciatura</span>
+                        <strong>Informática Aplicada a la Enseñanza e Implementación de Tecnología</strong>
+                    </button>
+
+                    <h3>Cursos y certificaciones</h3>
+                    <button class="opcion-estudio" type="button" aria-pressed="false"
+                        data-titulo="Programador orientado a objetos"
+                        data-descripcion="Curso de programación orientada a objetos, completado en 2021."
+                        data-imagen="images/POO.png">
+                        <span class="tipo-estudio">2021</span>
+                        <strong>Programador orientado a objetos</strong>
+                    </button>
+                    <button class="opcion-estudio" type="button" aria-pressed="false"
+                        data-titulo="Técnico en informática (Ofimática)"
+                        data-descripcion="Formación técnica en informática y herramientas de ofimática, completada en 2023."
+                        data-imagen="images/ofimatica.png">
+                        <span class="tipo-estudio">2023</span>
+                        <strong>Técnico en informática (Ofimática)</strong>
+                    </button>
+                    <button class="opcion-estudio" type="button" aria-pressed="false"
+                        data-titulo="Cómputo básico"
+                        data-descripcion="Curso de cómputo básico, completado en 2023."
+                        data-imagen="images/computo basico.png">
+                        <span class="tipo-estudio">2023</span>
+                        <strong>Cómputo básico</strong>
+                    </button>
+                    <button class="opcion-estudio" type="button" aria-pressed="false"
+                        data-titulo="Positioning SAP Business Data Cloud"
+                        data-descripcion="Certificación Positioning SAP Business Data Cloud, 2026."
+                        data-imagen="images/sap.jpg">
+                        <span class="tipo-estudio">2026</span>
+                        <strong>Positioning SAP Business Data Cloud</strong>
+                    </button>
+                </div>
+
+                <aside class="detalle-estudio" aria-live="polite">
+                    <div class="marco-certificado">
+                        <p id="placeholder-certificado" role="status">Agrega la imagen del certificado para verla aquí.</p>
+                        <img id="imagen-certificado" alt="" hidden>
+                    </div>
+                    <div class="informacion-estudio">
+                        <h3 id="titulo-estudio">Licenciatura en Informática Aplicada a la Enseñanza e Implementación de Tecnología</h3>
+                        <p id="descripcion-estudio">Formación universitaria en informática aplicada a la enseñanza y la implementación de tecnología.</p>
+                        <p class="ruta-certificado">Imagen esperada: <code id="ruta-certificado">images/certificados/licenciatura.jpg</code></p>
+                    </div>
+                </aside>
+            </div>
         </section>
 
         <section id="proyectos" hidden>
-            <h2>Actividades personales y proyectos</h2>
-            <h3>Soluciones Universales - Canal de YouTube — 2021 - Presente</h3>
-            <p>
-                Plataforma de contenido especializado en resolución de problemas tecnológicos, tutoriales de software y
-                hardware, e instalación de sistemas operativos. Gestión completa del proyecto: investigación técnica,
-                producción audiovisual, edición multimedia y publicación de contenido. Aplicación práctica de
-                competencias en ofimática, edición de video, diseño gráfico y comunicación técnica.
-            </p>
+            <header class="encabezado-proyectos">
+                <p class="etiqueta-proyectos">Trabajo y creación</p>
+                <h2>Proyectos y canales</h2>
+                <p>Contenido tecnológico y creativo en diferentes plataformas.</p>
+            </header>
+            <div class="tarjetas-proyectos">
+                <article class="tarjeta-proyecto proyecto-destacado">
+                    <span class="etiqueta-proyecto">Canal principal · 2021–presente</span>
+                    <h3>Soluciones Universales en YouTube</h3>
+                    <p>
+                        Tutoriales de tecnología, software y hardware, e instalación de sistemas operativos.
+                        Incluye investigación, producción audiovisual, edición y publicación del contenido.
+                    </p>
+                    <a class="enlace-proyecto" href="https://www.youtube.com/@solucionesuniversalespanama" target="_blank" rel="noopener noreferrer">
+                        Visitar canal <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <span class="etiqueta-proyecto">Blog · 2021–presente</span>
+                    <h3>Blog Soluciones Universales</h3>
+                    <p>
+                        Guías y tutoriales escritos sobre tecnología, con instrucciones e imágenes para complementar
+                        el contenido del canal.
+                    </p>
+                    <span class="enlace-proyecto pendiente-proyecto">Agrega aquí el enlace del blog</span>
+                </article>
+
+                <article class="tarjeta-proyecto proyecto-pendiente">
+                    <span class="etiqueta-proyecto">Canal de YouTube</span>
+                    <h3>Canal adicional 1</h3>
+                    <p>Reemplaza este texto con el nombre y una breve descripción del canal.</p>
+                    <span class="enlace-proyecto pendiente-proyecto">Agrega aquí el enlace del canal</span>
+                </article>
+
+                <article class="tarjeta-proyecto proyecto-pendiente">
+                    <span class="etiqueta-proyecto">Canal de YouTube</span>
+                    <h3>Canal adicional 2</h3>
+                    <p>Reemplaza este texto con el nombre y una breve descripción del canal.</p>
+                    <span class="enlace-proyecto pendiente-proyecto">Agrega aquí el enlace del canal</span>
+                </article>
+
+                <article class="tarjeta-proyecto proyecto-pendiente">
+                    <span class="etiqueta-proyecto">Canal de YouTube</span>
+                    <h3>Canal adicional 3</h3>
+                    <p>Reemplaza este texto con el nombre y una breve descripción del canal.</p>
+                    <span class="enlace-proyecto pendiente-proyecto">Agrega aquí el enlace del canal</span>
+                </article>
+            </div>
         </section>
         <section id="contacto" hidden>
             <h2>Contacto</h2>
+            <form action="https://formsubmit.co/josemartinez.2992000@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portafolio">
+                <input type="hidden" name="_template" value="table">
+                <fieldset>
+                    <legend>Envíame un mensaje</legend>
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="name" autocomplete="name" required placeholder="Ejemplo: José Martínez">
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="email" autocomplete="email" required placeholder="nombre@empresa.com">
+                    </div>
+                    <div class="campo">
+                        <label for="empresa">Empresa <span>(opcional)</span></label>
+                        <input type="text" id="empresa" name="company" autocomplete="organization" placeholder="Nombre de la empresa">
+                    </div>
+                    <div class="campo">
+                        <label for="asunto">Asunto</label>
+                        <input type="text" id="asunto" name="topic" required placeholder="¿En qué puedo ayudarte?">
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="message" rows="6" required placeholder="Cuéntame brevemente sobre tu consulta o propuesta"></textarea>
+                    </div>
+                    <button type="submit">Enviar mensaje</button>
+                    <p class="aviso-formulario">Tu mensaje y tus datos de contacto se enviarán mediante FormSubmit para que pueda responderte.</p>
+                </fieldset>
+            </form>
             <p>Email: <a href="mailto:josemartinez.2992000@gmail.com">josemartinez.2992000@gmail.com</a></p>
         </section>
     </main>
 
     <footer class="pie_pag">
-        <div class="principal"><div class="columna">
-            <h3>Contacto</h3>
-            <p>Email: josemartinez.2992000@gmail.com</p>
+        <div class="principal">
+            <div class="columna columna-contacto">
+                <p class="marca-footer">José Martínez</p>
+                <p>Licenciado en enseñanza e implementación de tecnologías.</p>
+                <p class="mensaje-footer">¿Tienes una consulta o propuesta?</p>
+                <a class="enlace-correo" href="mailto:josemartinez.2992000@gmail.com">josemartinez.2992000@gmail.com</a>
+            </div>
+
+            <div class="columna">
+                <h3>Explora</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#educacion">Educación</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="columna">
+                <h3>Conecta</h3>
+                <p>Encuéntrame en redes sociales</p>
+                <ul class="redes-sociales">
+                    <li>
+                        <a href="https://www.instagram.com/solucionesuniversalespanama/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Soluciones Universales">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/@solucionesuniversalespanama" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Soluciones Universales">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path fill="#ff0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/>
+                                <path fill="#fff" d="m9.6 15.7 6.2-3.7-6.2-3.7v7.4Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.facebook.com/solucionesuniversalespanama" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Soluciones Universales">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path fill="#1877f2" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.03 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.98h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer" aria-label="Pexels (enlace al perfil pendiente de configurar)" title="Cambia este enlace por tu perfil de Pexels">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path fill="currentColor" d="M5 3h7a5 5 0 0 1 0 10H8v8H5V3Zm3 3v4h4a2 2 0 1 0 0-4H8Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.dailymotion.com/" target="_blank" rel="noopener noreferrer" aria-label="Dailymotion (enlace al perfil pendiente de configurar)" title="Cambia este enlace por tu perfil de Dailymotion">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <rect x="2" y="2" width="20" height="20" rx="6" fill="#00a0e4"/>
+                                <path fill="#fff" d="M8 6h4.5a6 6 0 1 1 0 12H8V6Zm3 3v6h1.5a3 3 0 1 0 0-6H11Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://ok.ru/" target="_blank" rel="noopener noreferrer" aria-label="OK.ru (enlace al perfil pendiente de configurar)" title="Cambia este enlace por tu perfil de OK.ru">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <circle cx="12" cy="12" r="12" fill="#ee8208"/>
+                                <path fill="#fff" d="M8 8.5a4 4 0 1 1 8 0 4 4 0 0 1-8 0Zm2.2 0a1.8 1.8 0 1 0 3.6 0 1.8 1.8 0 0 0-3.6 0Zm-1.6 5.1a5.8 5.8 0 0 0 6.8 0l1.2 1.8a8 8 0 0 1-3.5 1.4l2.4 2.4-1.6 1.6-2.4-2.4-2.4 2.4-1.6-1.6 2.4-2.4a8 8 0 0 1-3.5-1.4l1.2-1.8Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok (enlace al perfil pendiente de configurar)" title="Cambia este enlace por tu perfil de TikTok">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path fill="#25f4ee" d="M14 3h3c.2 2 1.3 3.3 3 3.8v3.1a8 8 0 0 1-3-1v6.2a6 6 0 1 1-6-6c.4 0 .8 0 1.2.1v3.2a3 3 0 1 0 1.8 2.7V3Z"/>
+                                <path fill="#fe2c55" d="M13 4h3c.2 2 1.3 3.3 3 3.8v3.1a8 8 0 0 1-3-1v6.2a6 6 0 0 1-6 6v-3a3 3 0 0 0 3-3V4Z"/>
+                                <path fill="#fff" d="M13.5 3h3c.2 2 1.3 3.3 3 3.8v3.1a8 8 0 0 1-3-1v6.2a6 6 0 1 1-6-6c.4 0 .8 0 1.2.1v3.2a3 3 0 1 0 1.8 2.7V3Z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
 
-        <div class="columna">
-            <h3>Navegación</h3>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </div>
-
-        <div class="columna">
-            <h3>Redes sociales</h3>
-            <ul>
-                <li><a href="https://www.instagram.com/solucionesuniversalespanama/">Instagram</a></li>
-                <li><a href="https://www.youtube.com/@solucionesuniversalespanama">YouTube</a></li>
-            </ul>
+        <div class="pie-inferior">
+            <p>© <span data-current-year>2026</span> José Martínez · Portafolio personal</p>
+            <a href="#inicio">Volver al inicio ↑</a>
         </div>
     </div>
     </footer>
