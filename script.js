@@ -57,19 +57,19 @@
 		const opciones = [...document.querySelectorAll('.opcion-estudio')];
 		const titulo = document.getElementById('titulo-estudio');
 		const descripcion = document.getElementById('descripcion-estudio');
-		const rutaCertificado = document.getElementById('ruta-certificado');
+		const enlaceCertificado = document.getElementById('enlace-certificado');
 		const placeholder = document.getElementById('placeholder-certificado');
 		const imagen = document.getElementById('imagen-certificado');
 
 		if (!opciones.length) return;
-		if (!titulo || !descripcion || !rutaCertificado || !placeholder || !imagen) {
+		if (!titulo || !descripcion || !enlaceCertificado || !placeholder || !imagen) {
 			console.error('Faltan elementos necesarios para mostrar los certificados.');
 			return;
 		}
 
 		function mostrarCertificado(opcion) {
-			const { titulo: nombre, descripcion: detalle, imagen: ruta } = opcion.dataset;
-			if (!nombre || !detalle || !ruta) {
+			const { titulo: nombre, descripcion: detalle, emisor, enlace, imagen: ruta } = opcion.dataset;
+			if (!nombre || !detalle || !emisor || !enlace || !ruta) {
 				console.error('La opción de educación no tiene todos sus datos.');
 				return;
 			}
@@ -82,7 +82,8 @@
 
 			titulo.textContent = nombre;
 			descripcion.textContent = detalle;
-			rutaCertificado.textContent = ruta;
+			enlaceCertificado.href = enlace;
+			enlaceCertificado.textContent = `Ver certificado en ${emisor}`;
 			imagen.alt = `Certificado de ${nombre}`;
 			imagen.hidden = true;
 			imagen.removeAttribute('src');

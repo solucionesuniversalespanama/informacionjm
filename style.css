@@ -407,6 +407,13 @@ footer .columna ul.redes-sociales {
     height: 28px;
 }
 
+.redes-sociales img {
+    display: block;
+    width: 28px;
+    height: 28px;
+    filter: brightness(0) invert(1);
+}
+
 #habilidades .encabezado-habilidades {
     max-width: 720px;
     margin: 0 auto 32px;
@@ -744,11 +751,12 @@ a.enlace-proyecto:focus-visible {
     font-size: 0.9rem;
 }
 
-.ruta-certificado code {
+.ruta-certificado a {
     display: inline-block;
     max-width: 100%;
     color: #2456b3;
     overflow-wrap: anywhere;
+    text-underline-offset: 3px;
 }
 
 footer .pie-inferior {
