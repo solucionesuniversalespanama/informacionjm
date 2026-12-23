@@ -109,12 +109,84 @@
 		mostrarCertificado(opciones.find((opcion) => opcion.classList.contains('activa')) || opciones[0]);
 	}
 
+	function configurarProyectos() {
+		const opciones = [...document.querySelectorAll('.opcion-proyecto')];
+		const tipo = document.getElementById('tipo-detalle-proyecto');
+		const nombre = document.getElementById('nombre-proyecto');
+		const descripcion = document.getElementById('descripcion-proyecto');
+		const marcoLogo = document.getElementById('marco-logo-proyecto');
+		const logo = document.getElementById('logo-proyecto');
+		const logoFallback = document.getElementById('logo-proyecto-fallback');
+		const estadistica = document.getElementById('estadistica-proyecto');
+		const cantidadSuscriptores = document.getElementById('cantidad-suscriptores');
+		const enlace = document.getElementById('enlace-proyecto');
+		const textoEnlace = document.getElementById('texto-enlace-proyecto');
+
+		if (!opciones.length) return;
+		if (!tipo || !nombre || !descripcion || !marcoLogo || !logo || !logoFallback || !estadistica
+			|| !cantidadSuscriptores || !enlace || !textoEnlace) {
+			console.error('Faltan elementos necesarios para mostrar los proyectos.');
+			return;
+		}
+
+		function mostrarProyecto(opcion) {
+			const {
+				tipo: categoria,
+				nombre: titulo,
+				descripcion: detalle,
+				enlace: url,
+				logo: imagenLogo,
+				fondoLogo,
+				suscriptores,
+				accion
+			} = opcion.dataset;
+
+			if (!categoria || !titulo || !detalle || !url || !imagenLogo) {
+				console.error('La opción de proyecto no tiene todos sus datos.');
+				return;
+			}
+
+			opciones.forEach((elemento) => {
+				const activa = elemento === opcion;
+				elemento.classList.toggle('activa', activa);
+				elemento.setAttribute('aria-pressed', String(activa));
+			});
+
+			tipo.textContent = categoria;
+			nombre.textContent = titulo;
+			descripcion.textContent = detalle;
+			marcoLogo.classList.toggle('logo-proyecto-oscuro', fondoLogo === 'oscuro');
+			enlace.href = url;
+			textoEnlace.textContent = accion || 'Visitar canal';
+			estadistica.hidden = !suscriptores;
+			if (suscriptores) cantidadSuscriptores.textContent = suscriptores;
+
+			logo.hidden = false;
+			logoFallback.hidden = true;
+			logo.alt = `Logo de ${titulo}`;
+			logo.onerror = () => {
+				logo.hidden = true;
+				logoFallback.textContent = titulo.slice(0, 2).toUpperCase();
+				logoFallback.hidden = false;
+			};
+			logo.src = imagenLogo;
+		}
+
+		opciones.forEach((opcion) => {
+			opcion.addEventListener('click', () => mostrarProyecto(opcion));
+		});
+
+		mostrarProyecto(opciones.find((opcion) => opcion.classList.contains('activa')) || opciones[0]);
+	}
+
 	if (document.readyState === 'loading') {
 		document.addEventListener('DOMContentLoaded', configurarSecciones);
 		document.addEventListener('DOMContentLoaded', configurarCertificados);
+		document.addEventListener('DOMContentLoaded', configurarProyectos);
 	} else {
 		configurarSecciones();
 		configurarCertificados();
+		configurarProyectos();
 	}
 
 	const anioActual = document.querySelector('[data-current-year]');
